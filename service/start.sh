@@ -1,6 +1,6 @@
 #!/bin/sh
 # Render mounts the data disk as root. Give it to the node user, then run the server as that user.
-set -e
+set -eu
 DATA_DIR="${DATA_DIR:-/tmp/codecity}"
 mkdir -p "$DATA_DIR"
 chown -R node:node "$DATA_DIR"

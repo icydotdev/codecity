@@ -23,6 +23,7 @@ services:
     numInstances: 1
     dockerfilePath: ./service/Dockerfile
     dockerContext: .
+    autoDeployTrigger: checksPass
     healthCheckPath: /healthz
     # Deploy only for changes that affect the service or the maps.
     buildFilter:
