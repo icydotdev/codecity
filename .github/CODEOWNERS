@@ -1,0 +1,7 @@
+# Dependency, automation, release, and deployment controls need maintainer review.
+/package.json @Hganavak
+/package-lock.json @Hganavak
+/.github/ @Hganavak
+/service/Dockerfile @Hganavak
+/render.yaml @Hganavak
+/vercel.json @Hganavak
